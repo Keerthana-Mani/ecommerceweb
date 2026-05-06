@@ -1,0 +1,74 @@
+/* Floating chat container */
+.chat-container {
+  position: fixed;
+  bottom: 80px; /* above FAB */
+  right: 20px;
+  width: 320px;
+  max-width: 90%;
+  z-index: 1000;
+  animation: slideIn 0.3s ease-in-out;
+}
+
+/* Chat box styling */
+.chat-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Messages */
+.messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.message.user {
+  background: #3b82f6;
+  color: #fff;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #f1f1f1;
+  color: #111;
+  align-self: flex-start;
+}
+
+/* Input box */
+.input-box {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.input-box button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+/* Slide-in animation */
+@keyframes slideIn {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
